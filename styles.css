@@ -1,0 +1,51 @@
+body {
+    background-color: #ffcccb; /* لون خلفية لطيف */
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+h1 {
+    color: #ff69b4; /* لون زهري */
+    font-size: 3em;
+    transition: transform 0.5s;
+}
+
+h1:hover {
+    transform: scale(1.1); /* تأثير تكبير عند التحويم */
+}
+
+p {
+    color: #333;
+    font-size: 1.5em;
+    margin: 20px 0;
+}
+
+.love-button {
+    background-color: #ff1493; /* لون الزر */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.love-button:hover {
+    background-color: #ff69b4; /* تغيير لون الزر عند التحويم */
+}
+
+#love-message {
+    margin-top: 20px;
+    color: #333;
+    font-size: 1.5em;
+}
+
+.hidden {
+    display: none;
+}

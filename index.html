@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع الحب لإكرام</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>أحبك إكرام ❤️</h1>
+        <p>أنتِ نجمة حياتي، وبدونك لا أستطيع العيش.</p>
+        <button class="love-button" onclick="showLoveMessage()">أضغط هنا لتشعر بحبي!</button>
+        <div id="love-message" class="hidden"></div>
+    </div>
+
+    <script>
+        function showLoveMessage() {
+            const messageDiv = document.getElementById('love-message');
+            messageDiv.innerHTML = '<p>أنتِ مصدر سعادتي، أحبك بكل ما فيني!</p>';
+            messageDiv.classList.remove('hidden');
+            messageDiv.style.display = 'block'; // تأكد من عرض الرسالة
+        }
+    </script>
+</body>
+</html>
